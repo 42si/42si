@@ -8,6 +8,35 @@
 
 </p>
 
+## About
+
+Independent **AI/ML & Systems Engineer** (ex. PKSHA Technology, 42 Tokyo Piscine Rank #1).
+Building autonomous agent orchestration harnesses, high-throughput LLM inference pipelines, and developer tooling on top of frontier AI models—including **Grok (Grok Build, Grok API, Grok Bot)** and open-weight local models.
+
+### Focus Areas
+
+- **Autonomous Coding & Agent Orchestration**: Multi-agent task routing, unattended fleet automation, evaluation loops, and daily production workflows powered by Grok Bot, Grok API, and terminal coding agents.
+- **LLM Inference Optimization & Benchmarking**: Automated kernel/runtime hill-climbing (`autoresearch`) with strict accuracy guards (GPQA Diamond), quantization (NVFP4), and single-stream/concurrent throughput profiling.
+- **Developer Tools & Data Visualization**: Open-source visualization pipelines, GitHub SVG engines, and reproducible benchmark harnesses.
+
+### Highlighted Open-Source Projects
+
+| Project | Highlights |
+| --- | --- |
+| [**qwen38-flash-next-autoresearch**](https://github.com/42si/qwen38-flash-next-autoresearch) | Autonomous inference-speed optimization loop for `Qwen3.8-Flash-Next` (125B + 51B n-gram table) on NVIDIA DGX Spark (GB10) & RTX PRO 6000 with a GPQA Diamond accuracy guard. Reached **139.10 tok/s** single-stream decode (**296.73 tok/s** at c16, **185/198 = 93.4%** GPQA Diamond). |
+| [**frontier-model-release-timeline**](https://github.com/42si/frontier-model-release-timeline) | Source-linked frontier AI model release timeline generator with editable JSON, offline Node/FFmpeg rendering, and verified cadence analytics. |
+| [**contribution-gallery**](https://github.com/42si/contribution-gallery) | TypeScript / Vercel animated SVG art and live GitHub metrics engine powering this profile. |
+| [**LLMs-from-scratch**](https://github.com/42si/LLMs-from-scratch) / [**nano-chat**](https://github.com/42si/nano-chat) / [**ralph-loop**](https://github.com/42si/ralph-loop) | Hands-on LLM architecture, chat runtime, and autonomous agent loop implementations. |
+
+### Local Compute & Experiment Lab
+
+Running continuous local inference benchmarks and autonomous agent experiments across dedicated hardware:
+
+- **Current**: NVIDIA DGX Spark (GB10, 128 GB unified memory), NVIDIA RTX PRO 6000 Blackwell (96 GB VRAM), Apple Silicon fleet (M4 Max, M5 Pro)
+- **Expanding**: Adding **M5 Ultra (512 GB unified memory)** and **256 GB × 2** nodes to scale large-context local model benchmarking, multi-node serving, and autonomous agent workloads
+
+---
+
 <p align="center">
 
 <picture>
